@@ -1,0 +1,6 @@
+Optical coherence tomography (OCT) 
+age-related macular degeneration (AMD)
+Choroidal Neovascularization (CNV)
+Diabetic Macular Edema (DME)
+convolutional neural networks (CNNs) 
+Region of Interest (ROI)

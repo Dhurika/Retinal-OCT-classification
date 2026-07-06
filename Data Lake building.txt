@@ -1,0 +1,39 @@
+A data lake, a system or repository of data stored in its natural/raw format, usually represents the single store of all data from an enterprise. It can be established “on premises” (within an organization’s data centers) or “in the cloud” (cloud services from vendors like Amazon Web Services), and data lakes are essential to the maintenance of an organization’s crucial information.
+
+Data Lakes exists becoz we are all awash with data
+combination of data sources 
+Data lakes starts by collecting all those different types of data sources through a common ingestion framework
+
+step 1: Ingest
+Ingestion framework should be able to support with the diverse array of different types of data
+
+then standardize and centralize all the stuff into a common storage repository
+
+step 2: Store
+
+Data cleaning->feature extraction->advanced analytics
+
+step 3: Governance 
+collecting meta data
+right kind information about the tables in your data
+Being able to enforce policies so that the organsizations use data the way it is meant to be used, intended to be used to drive the business forward
+
+step 4: Apply
+build Dashboards
+Applications , automation
+
+ladder of AI
+1.Collect
+2.Organize
+3.Analyze
+4.infuse
+
+
+Tech stack
+1.Apache NiFi
+2.Apache NiFi Registry
+3.Apache Airflow
+4.PostgreSQL
+5.pgadmin
+6.MinIO
+7.Docker
